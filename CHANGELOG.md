@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.2.0] - 2026-12-31
+
+DSH 0.4 support.
+
+- `engines.dsh` widened to `^0.2.1-rc.3 || ^0.3.0-rc.1 || ^0.4.0-rc.1`; this also carries
+  the DSH 0.3 compatibility first published as 0.1.1.
+- Reviewed the client surfaces against the DSH `0.4.0-rc.1` upgrade guides and verified on
+  DSH `0.4.0-rc.1` and `0.4.0-rc.2`. In 0.4, `WorkspaceView` still exposes `path` (the
+  main directory of the workspace's default environment) and `sessionIds`, so tower
+  buildings, floors, staff and click-through keep working unchanged.
+- No runtime source changes; `client.js` is regenerated from the same `src/` with no
+  content change.
+
 ## [0.1.0] - 2026-11-06
 
 First public release.

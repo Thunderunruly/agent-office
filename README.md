@@ -35,7 +35,13 @@ English | [简体中文](README.zh-CN.md)
 
 ## Install
 
-Requires DSH **0.2.1-rc.3** or newer with the Web UI and plugin support.
+Requires DSH **0.2.1-rc.3** or newer with the Web UI and plugin support
+(`engines.dsh`: `^0.2.1-rc.3 || ^0.3.0-rc.1 || ^0.4.0-rc.1`; includes the DSH 0.3
+compatibility published as 0.1.1). The client surfaces were reviewed against the
+`0.3.0-rc.1` and `0.4.0-rc.1` upgrade guides and verified on DSH `0.4.0-rc.1` and
+`0.4.0-rc.2`. DSH 0.4's `WorkspaceView` still exposes `path` (the main directory of the
+workspace's default environment) and `sessionIds`, which the office uses for building
+names and floor membership.
 
 1. **From npm** (recommended):
 
